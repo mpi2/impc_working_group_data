@@ -1,7 +1,7 @@
 impc_api
 jupyter
 jupyter-server>=2.21.1
-jupyterlab>=4.6.5
+jupyterlab>=4.6.7
 matplotlib
 matplotlib-venn
 numpy
